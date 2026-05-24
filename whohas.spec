@@ -3,7 +3,7 @@ Summary(hu.UTF-8):	whohas egy parancssoros eszköz, amellyel különböző csoma
 Summary(pl.UTF-8):	Konsolowe narzędzie pozwalacjące przeszukiwać kilka list pakietów jednocześnie
 Name:		whohas
 Version:	0.29
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Applications/Terminal
 Source0:	http://www.philippwesche.org/200811/whohas/%{name}-%{version}.tar.gz
